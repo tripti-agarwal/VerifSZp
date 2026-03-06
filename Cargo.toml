@@ -1,0 +1,11 @@
+[package]
+name = "float_types_demo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+half = "2.4"
+
+[[bin]]
+name = "verify_file"
+path = "src/verify_file.rs"
